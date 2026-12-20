@@ -12,7 +12,8 @@
     "type-check": "tsc",
     "unused": "ts-unused-exports",
     "codegen": "graphql-codegen --config codegen.yml",
-    "prepare": "husky"
+    "prepare": "husky",
+    "predev": "kill-port 8079"
   },
   "dependencies": {
     "@apollo/client": "^3.11.8",
@@ -107,6 +108,7 @@
     "eslint-plugin-promise": "^4.3.1",
     "eslint-plugin-react": "^7.37.2",
     "husky": "^9.1.6",
+    "kill-port": "^2.0.1",
     "postcss-preset-env": "^7.8.3",
     "prettier": "^2.8.8",
     "tailwindcss": "^3.4.14",
